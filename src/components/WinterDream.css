@@ -1,0 +1,379 @@
+
+.winter-dream {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 110px 24px;
+  color: #eee5d0;
+  background:
+    radial-gradient(ellipse at 50% 35%, #243e4a, transparent 65%),
+    linear-gradient(180deg, #101e2b, #0a171e);
+}
+
+.winter-dream-content {
+  position: relative;
+  z-index: 2;
+  max-width: 950px;
+  margin: auto;
+  text-align: center;
+}
+
+.winter-eyebrow {
+  color: #c4a875;
+  font-size: 10px;
+  letter-spacing: 4px;
+}
+
+.winter-dream h2 {
+  margin: 20px 0 5px;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(43px, 7vw, 76px);
+  font-weight: 400;
+}
+
+.winter-subtitle {
+  color: #d0b783;
+  font-family: "Caveat", cursive;
+  font-size: 27px;
+}
+
+.winter-moon {
+  display: grid;
+  place-items: center;
+  width: 75px;
+  height: 75px;
+  margin: 30px auto -5px;
+  color: #e8d7a8;
+  filter: drop-shadow(0 0 18px rgba(231, 211, 160, 0.5));
+}
+
+.winter-village {
+  position: relative;
+  height: 330px;
+  margin: 0 auto 30px;
+  overflow: hidden;
+  background: linear-gradient(
+    180deg,
+    rgba(11, 28, 41, 0.1),
+    rgba(174, 194, 199, 0.09)
+  );
+  border-bottom: 1px solid rgba(227, 222, 205, 0.2);
+}
+
+.village-mountain {
+  position: absolute;
+  bottom: 75px;
+  width: 0;
+  height: 0;
+  border-left: 180px solid transparent;
+  border-right: 180px solid transparent;
+  border-bottom: 170px solid #233b48;
+  opacity: 0.7;
+}
+
+.mountain-one {
+  left: -30px;
+}
+
+.mountain-two {
+  right: -50px;
+  transform: scale(0.8);
+  border-bottom-color: #304854;
+}
+
+.village-castle {
+  position: absolute;
+  bottom: 145px;
+  left: 50%;
+  display: flex;
+  align-items: flex-end;
+  gap: 5px;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+.castle-main {
+  position: relative;
+  width: 115px;
+  height: 85px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding-top: 20px;
+  background: #647c7d;
+  border: 1px solid #b6c3b8;
+}
+
+.castle-main span {
+  width: 11px;
+  height: 20px;
+  background: #e8c77c;
+  box-shadow: 0 0 13px rgba(232, 199, 124, 0.7);
+}
+
+.castle-tower {
+  position: relative;
+  width: 38px;
+  height: 110px;
+  background: #536e70;
+  border: 1px solid #b6c3b8;
+}
+
+.castle-tower::before {
+  content: "";
+  position: absolute;
+  top: -35px;
+  left: -5px;
+  border-left: 23px solid transparent;
+  border-right: 23px solid transparent;
+  border-bottom: 36px solid #a5b4aa;
+}
+
+.village-houses {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  display: flex;
+  align-items: flex-end;
+  gap: 14px;
+  transform: translateX(-50%);
+  z-index: 3;
+}
+
+.village-house {
+  position: relative;
+  width: 72px;
+}
+
+.house-body {
+  height: 55px;
+  padding: 16px 9px;
+  display: flex;
+  justify-content: space-around;
+  background: #755f50;
+  border: 1px solid #c1ad8e;
+}
+
+.house-body span {
+  width: 11px;
+  height: 17px;
+  background: #edca7d;
+  box-shadow: 0 0 11px rgba(237, 202, 125, 0.7);
+}
+
+.house-roof {
+  height: 0;
+  border-left: 42px solid transparent;
+  border-right: 42px solid transparent;
+  border-bottom: 35px solid #d8d7cb;
+  margin-left: -6px;
+  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.2));
+}
+
+.house-1 {
+  transform: scale(1.15);
+}
+
+.house-2 {
+  transform: scale(0.85);
+}
+
+.village-ground {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 70px;
+  background: linear-gradient(#d5dce0, #f0eee4);
+  border-radius: 50% 50% 0 0;
+}
+
+.village-tree {
+  position: absolute;
+  bottom: 40px;
+  width: 65px;
+  height: 90px;
+  color: #829b8b;
+  z-index: 4;
+}
+
+.tree-left {
+  left: 8%;
+}
+
+.tree-right {
+  right: 8%;
+}
+
+.winter-introduction {
+  max-width: 610px;
+  margin: 30px auto 55px;
+  color: #c4c7c0;
+  font-family: "Playfair Display", serif;
+  font-size: 15px;
+  line-height: 2;
+}
+
+.winter-scene-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 17px;
+  max-width: 760px;
+  margin: auto;
+}
+
+.winter-scene-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  min-height: 155px;
+  padding: 25px;
+  border: 1px solid rgba(195, 166, 111, 0.3);
+  color: #e9dfca;
+  background: rgba(222, 224, 211, 0.045);
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.winter-scene-card:hover,
+.winter-scene-card.active {
+  border-color: #c6a66e;
+  background: rgba(195, 166, 111, 0.1);
+  transform: translateY(-3px);
+}
+
+.winter-scene-card svg {
+  color: #c9ad7a;
+}
+
+.scene-german {
+  color: #c9ad7a;
+  font-family: "Caveat", cursive;
+  font-size: 21px;
+}
+
+.winter-scene-card strong {
+  font-family: "Playfair Display", serif;
+  font-size: 17px;
+  font-weight: 400;
+}
+
+.scene-description {
+  color: #c7c5b8;
+  font-family: "Playfair Display", serif;
+  font-size: 13px;
+  line-height: 1.8;
+  animation: winterReveal 0.3s ease;
+}
+
+.winter-ending {
+  margin-top: 75px;
+  color: #d1b17b;
+}
+
+.winter-ending p {
+  margin: 12px 0 4px;
+  font-family: "Caveat", cursive;
+  font-size: 26px;
+}
+
+.winter-ending span {
+  color: #aaa99f;
+  font-family: "Playfair Display", serif;
+  font-size: 12px;
+}
+
+.winter-dream-stars {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.winter-dream-stars span {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #e8dfc7;
+  box-shadow: 0 0 9px #e8dfc7;
+  animation: winterTwinkle 3s ease-in-out infinite alternate;
+}
+
+@keyframes winterTwinkle {
+  from {
+    opacity: 0.2;
+    transform: scale(0.7);
+  }
+
+  to {
+    opacity: 0.95;
+    transform: scale(1.4);
+  }
+}
+
+@keyframes winterReveal {
+  from {
+    opacity: 0;
+    transform: translateY(7px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .winter-dream {
+    padding: 80px 17px;
+  }
+
+  .winter-village {
+    height: 270px;
+  }
+
+  .winter-scene-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .village-houses {
+    gap: 5px;
+  }
+
+  .village-house {
+    width: 60px;
+  }
+
+  .house-body {
+    height: 45px;
+  }
+
+  .tree-left {
+    left: 1%;
+  }
+
+  .tree-right {
+    right: 1%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .winter-dream *,
+  .winter-dream *::before,
+  .winter-dream *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .winter-dream {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .winter-scene-card {
+    break-inside: avoid;
+  }
+}

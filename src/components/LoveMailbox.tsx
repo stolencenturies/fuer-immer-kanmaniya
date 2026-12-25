@@ -1,5 +1,5 @@
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import {
   Mail,
   MailOpen,
@@ -11,7 +11,7 @@ import {
   Inbox,
 } from "lucide-react";
 
-type Sender = "You" | "Ayantika";
+type Sender = "You" | "Shaalini";
 
 type MailLetter = {
   id: string;
@@ -58,7 +58,7 @@ function LoveMailbox() {
   const selectedLetter =
     letters.find((letter) => letter.id === selectedLetterId) ?? null;
 
-  function saveLetter(event: React.FormEvent<HTMLFormElement>) {
+  function saveLetter(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
 
     if (!title.trim() || !message.trim()) return;
@@ -162,7 +162,7 @@ function LoveMailbox() {
               onChange={(event) => setSender(event.target.value as Sender)}
             >
               <option value="You">You</option>
-              <option value="Ayantika">Ayantika</option>
+              <option value="Shaalini">Shaalini</option>
             </select>
 
             <label htmlFor="mail-title">Letter title</label>

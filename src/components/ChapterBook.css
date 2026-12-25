@@ -1,0 +1,327 @@
+
+.chapter-book {
+  position: relative;
+  overflow: hidden;
+  padding: 110px 24px;
+  color: #e8dfc9;
+  background:
+    radial-gradient(ellipse at 50% 20%, rgba(119, 88, 57, 0.12), transparent 55%),
+    #111c1b;
+}
+
+.chapter-book-heading {
+  max-width: 650px;
+  margin: 0 auto 85px;
+  text-align: center;
+}
+
+.chapter-book-overline {
+  color: #b99a65;
+  font-size: 10px;
+  letter-spacing: 4px;
+}
+
+.chapter-book-heading h2,
+.chapter-book-heading h3 {
+  margin: 18px 0 0;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(42px, 7vw, 67px);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.chapter-book-heading h3 {
+  margin-top: 4px;
+  color: #c5a36d;
+  font-style: italic;
+}
+
+.chapter-book-heading > p {
+  max-width: 420px;
+  margin: 23px auto 0;
+  color: #bcb6a7;
+  font-family: "Playfair Display", serif;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.chapter-book-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+  color: #c6a66e;
+}
+
+.chapter-book-divider span {
+  width: 65px;
+  height: 1px;
+  background: #8c744e;
+}
+
+.chapter-timeline {
+  position: relative;
+  width: min(100%, 760px);
+  margin: 0 auto;
+}
+
+.chapter-timeline::before {
+  content: "";
+  position: absolute;
+  top: 25px;
+  bottom: 25px;
+  left: 25px;
+  width: 1px;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    #a88a5d 8%,
+    #a88a5d 92%,
+    transparent
+  );
+}
+
+.chapter-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: 24px;
+  margin-bottom: 36px;
+}
+
+.chapter-marker {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 51px;
+  height: 51px;
+  border: 1px solid #b99a65;
+  border-radius: 50%;
+  color: #d3b77e;
+  background: #172923;
+  font-family: "Playfair Display", serif;
+  font-size: 19px;
+}
+
+.chapter-card-content {
+  padding: 29px 32px;
+  border: 1px solid rgba(191, 162, 111, 0.3);
+  background:
+    linear-gradient(135deg, rgba(244, 231, 202, 0.06), transparent 70%),
+    #1a2823;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+  transition: border-color 0.3s ease;
+}
+
+.chapter-card-open .chapter-card-content {
+  border-color: rgba(202, 172, 118, 0.75);
+}
+
+.chapter-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.chapter-date {
+  color: #b99a65;
+  font-size: 9px;
+  letter-spacing: 2.5px;
+}
+
+.chapter-icon {
+  color: #c4a776;
+}
+
+.chapter-card-content h4 {
+  margin: 18px 0 4px;
+  color: #eee3ca;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(25px, 4vw, 34px);
+  font-weight: 400;
+}
+
+.chapter-subtitle {
+  margin: 0;
+  color: #c5a779;
+  font-family: "Caveat", cursive;
+  font-size: 22px;
+}
+
+.chapter-description {
+  max-width: 480px;
+  margin: 15px 0 20px;
+  color: #bdb9ab;
+  font-family: "Playfair Display", serif;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.chapter-read-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border: 0;
+  border-bottom: 1px solid #a88a5d;
+  color: #dfc697;
+  background: transparent;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+}
+
+.chapter-read-button svg {
+  transition: transform 0.3s ease;
+}
+
+.chapter-read-button .chapter-chevron-open {
+  transform: rotate(180deg);
+}
+
+.chapter-letter {
+  margin-top: 25px;
+  padding: 25px;
+  border: 1px solid rgba(177, 146, 99, 0.25);
+  background: #e9dfc9;
+  color: #344137;
+  animation: chapterReveal 0.4s ease both;
+}
+
+.chapter-letter-label {
+  color: #8c7048;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.chapter-letter h5 {
+  margin: 17px 0 12px;
+  font-family: "Playfair Display", serif;
+  font-size: 23px;
+  font-weight: 400;
+}
+
+.chapter-letter > p {
+  color: #495348;
+  font-family: "Playfair Display", serif;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.chapter-letter blockquote {
+  margin: 22px 0;
+  padding-left: 16px;
+  border-left: 2px solid #a78350;
+  color: #856a47;
+  font-family: "Caveat", cursive;
+  font-size: 22px;
+}
+
+.chapter-letter-end {
+  display: block;
+  color: #8d7049;
+  font-family: "Caveat", cursive;
+  font-size: 21px;
+  text-align: right;
+}
+
+.chapter-book-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 75px;
+  color: #b99a65;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.chapter-book-footer svg {
+  color: #c5a36d;
+}
+
+@keyframes chapterReveal {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .chapter-book {
+    padding: 80px 17px;
+  }
+
+  .chapter-book-heading {
+    margin-bottom: 55px;
+  }
+
+  .chapter-card {
+    grid-template-columns: 36px 1fr;
+    gap: 13px;
+  }
+
+  .chapter-timeline::before {
+    left: 17px;
+  }
+
+  .chapter-marker {
+    width: 35px;
+    height: 35px;
+    font-size: 14px;
+  }
+
+  .chapter-card-content {
+    padding: 22px 17px;
+  }
+
+  .chapter-date {
+    font-size: 8px;
+    letter-spacing: 1.2px;
+  }
+
+  .chapter-letter {
+    padding: 18px;
+  }
+
+  .chapter-book-footer {
+    gap: 9px;
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chapter-book *,
+  .chapter-book *::before,
+  .chapter-book *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .chapter-book {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .chapter-card-content {
+    break-inside: avoid;
+  }
+
+  .chapter-letter {
+    display: block !important;
+  }
+
+  .chapter-read-button {
+    display: none;
+  }
+}
